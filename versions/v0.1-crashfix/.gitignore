@@ -1,0 +1,19 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Challenge data and generated artifacts
+data/
+dataset/
+datasets/
+private/
+cache/
+logs/
+outputs/
+submission.json
+Submission.json
+*.pdf
+*.xlsx
+*.csv
